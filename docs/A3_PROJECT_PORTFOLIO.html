@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>A3 Project Portfolio — Django Girls Sierra Leone (DCOMP207)</title>
+  <style>
+    @page { size: A3 landscape; margin: 12mm; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: Tahoma, "Segoe UI", sans-serif;
+      font-size: 12pt;
+      color: #0f172a;
+      background: #e9f1ff;
+      margin: 0;
+      padding: 16px;
+      line-height: 1.45;
+    }
+    .sheet {
+      width: 100%;
+      max-width: 1500px;
+      margin: 0 auto 24px;
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 28px 34px;
+      box-shadow: 0 14px 36px rgba(15, 55, 125, 0.1);
+      page-break-after: always;
+    }
+    .sheet-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #dbeafe;
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+    }
+    .eyebrow { color: #0d6efd; font-weight: 700; font-size: 10pt; text-transform: uppercase; letter-spacing: 0.08em; }
+    h1, h2, h3 { margin: 0 0 8px; }
+    h1 { font-size: 20pt; }
+    .cols-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .cols-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card {
+      background: #f5f9ff;
+      border: 1px solid #dbeafe;
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+    .swatch-row { display: flex; gap: 10px; flex-wrap: wrap; }
+    .swatch {
+      width: 120px; border-radius: 10px; overflow: hidden; border: 1px solid #cbd5e1; font-size: 9.5pt;
+    }
+    .swatch-color { height: 48px; }
+    .swatch-meta { padding: 6px 8px; background: #fff; }
+    .screen-slot {
+      border: 2px dashed #93c5fd;
+      border-radius: 12px;
+      min-height: 125px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 10px;
+      background: #f8fbff;
+      font-size: 10.5pt;
+      color: #475569;
+    }
+    .qr-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 14px;
+      text-align: center;
+    }
+    .qr-input {
+      width: 100%;
+      padding: 6px 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 10pt;
+      margin-bottom: 10px;
+    }
+    @media print {
+      body { background: #ffffff; padding: 0; }
+      .sheet { box-shadow: none; margin: 0; border-radius: 0; }
+      .no-print { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print" style="max-width:1500px;margin:0 auto 14px;display:flex;justify-content:space-between;align-items:center;">
+    <strong>DCOMP207 Final Project — A3 Professional Project Portfolio (6 Sections)</strong>
+    <button onclick="window.print()" style="padding:8px 16px;border-radius:999px;border:0;background:#0d6efd;color:#fff;font-weight:700;cursor:pointer;">Print / Save A3 PDF</button>
+  </div>
+
+  <!-- SECTION 1: ORGANISATION -->
+  <section class="sheet">
+    <div class="sheet-head">
+      <div>
+        <div class="eyebrow">Section 1 &bull; Organisation Profile</div>
+        <h1>Django Girls Sierra Leone — Community Management Platform</h1>
+      </div>
+      <div style="text-align:right;font-size:10.5pt;">
+        <strong>DCOMP207 Web Programming</strong><br>
+        Semester 05 &bull; Faculty of ICT
+      </div>
+    </div>
+
+    <div class="cols-2">
+      <div class="card">
+        <h3>Organisation Name &amp; Logos</h3>
+        <p><strong>Organisation:</strong> Django Girls Sierra Leone</p>
+        <div style="display:flex;gap:16px;align-items:center;margin:10px 0;">
+          <img src="../assets/images/django-girls-logo.svg" alt="Django Girls Wordmark" style="height:56px;border:1px solid #dbeafe;border-radius:10px;">
+          <img src="../assets/images/dg-circle-logo.svg" alt="DG Sierra Leone Badge" style="height:56px;">
+        </div>
+        <h3>Background</h3>
+        <p>Django Girls Sierra Leone is a local non-profit coding initiative dedicated to introducing women and beginners across Freetown, Bo, Makeni, and Kenema to Python, Django, HTML/CSS, and practical software engineering through free workshops and peer mentorship.</p>
+      </div>
+      <div class="card">
+        <h3>Mission &amp; Vision</h3>
+        <p><strong>Mission:</strong> Lower barriers into web development by offering accessible workshops, guided resources, and supportive mentor connections.</p>
+        <p><strong>Vision:</strong> A thriving, inclusive community of confident women technologists building digital solutions across Sierra Leone.</p>
+        <h3>Services &amp; Target Users</h3>
+        <ul>
+          <li><strong>Services:</strong> Free coding workshops, curated tutorials, progress tracking, discussion forums, and 1-on-1 mentorship matching.</li>
+          <li><strong>Target Users:</strong> First-time learners, university IT students, volunteer mentors/coaches, and chapter administrators.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: PROBLEM & RESEARCH -->
+  <section class="sheet">
+    <div class="sheet-head">
+      <div>
+        <div class="eyebrow">Section 2 &bull; Problem &amp; Research</div>
+        <h1>Problem Statement, User Needs &amp; Proposed Solution</h1>
+      </div>
+      <div>DCOMP207 &bull; Semester 05</div>
+    </div>
+
+    <div class="cols-2">
+      <div class="card">
+        <h3>Existing Problem</h3>
+        <p>In Assignment 1, the platform only supported registration, login, and a basic welcome card. Outside the app, workshop sign-ups, learning links, mentor pairings, and attendance tracking were scattered across messaging groups and spreadsheets, causing drop-offs after one-day workshops.</p>
+        <h3>User Needs</h3>
+        <ul>
+          <li><strong>New Learners:</strong> Clear learning roadmap, tailored guides, and easy mentor access.</li>
+          <li><strong>Mentors:</strong> Visibility into mentee goals and structured Q&amp;A threads.</li>
+          <li><strong>Administrators:</strong> Centralised user/event/content management and participation analytics.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Proposed Solution</h3>
+        <p>Extend Assignment 1 into a full PHP 8 + MySQL community management system preserving the liquid-glass visual identity while adding:</p>
+        <ul>
+          <li>Interest-personalized member dashboard &amp; progress tracker</li>
+          <li>Member profiles with verified avatar uploads</li>
+          <li>Workshop RSVP &amp; participation tracking</li>
+          <li>Filterable resource library, discussion forum &amp; mentorship pairing</li>
+          <li>Role-guarded Admin Panel with CSV &amp; print analytics</li>
+        </ul>
+        <h3>Target Audience</h3>
+        <p>Beginner-to-intermediate female developers (ages 17–35), student technologists, and experienced Sierra Leone software mentors.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: UI/UX -->
+  <section class="sheet">
+    <div class="sheet-head">
+      <div>
+        <div class="eyebrow">Section 3 &bull; UI / UX Design System</div>
+        <h1>Mood Board, Colour Palette, Typography &amp; Wireframes</h1>
+      </div>
+      <div>Liquid Glass System</div>
+    </div>
+
+    <div class="cols-2">
+      <div class="card">
+        <h3>Mood Board &amp; Design System</h3>
+        <p>Frosted white translucent cards (<code>rgba(255,255,255,0.72)</code> + <code>backdrop-filter: blur(18px)</code>), pill navigation bar, soft ice-blue ambient orbs, 26px card radii, and crisp 1px white highlights.</p>
+        <h3>Colour Palette</h3>
+        <div class="swatch-row">
+          <div class="swatch"><div class="swatch-color" style="background:#0d6efd;"></div><div class="swatch-meta"><strong>Primary Blue</strong><br>#0D6EFD</div></div>
+          <div class="swatch"><div class="swatch-color" style="background:#0949b5;"></div><div class="swatch-meta"><strong>Deep Blue</strong><br>#0949B5</div></div>
+          <div class="swatch"><div class="swatch-color" style="background:#eef5ff;"></div><div class="swatch-meta"><strong>Ice Canvas</strong><br>#EEF5FF</div></div>
+          <div class="swatch"><div class="swatch-color" style="background:#0f172a;"></div><div class="swatch-meta"><strong>Ink Text</strong><br>#0F172A</div></div>
+          <div class="swatch"><div class="swatch-color" style="background:#15803d;"></div><div class="swatch-meta"><strong>Active Green</strong><br>#15803D</div></div>
+        </div>
+        <h3 style="margin-top:12px;">Typography</h3>
+        <p><strong>UI &amp; Headings:</strong> Segoe UI / Tahoma, 800 weight display titles, 1.04 tight hero leading.<br><strong>Documentation:</strong> Tahoma 12pt per module guidelines.</p>
+      </div>
+      <div class="card">
+        <h3>Low-Fidelity Wireframes (Member Dashboard &amp; Admin Dashboard)</h3>
+        <div class="cols-2" style="gap:10px;">
+          <div>
+            <strong style="font-size:9.5pt;color:#0949b5;display:block;margin-bottom:4px;">1. Member Dashboard (<code>dashboard.php</code>)</strong>
+            <svg viewBox="0 0 520 260" width="100%" style="background:#fff;border:1px solid #cbd5e1;border-radius:10px;">
+              <rect x="14" y="12" width="492" height="30" rx="15" fill="#e2e8f0"/>
+              <circle cx="32" cy="27" r="9" fill="#0d6efd"/>
+              <rect x="210" y="21" width="54" height="12" rx="6" fill="#0d6efd"/>
+              <rect x="272" y="21" width="44" height="12" rx="6" fill="#94a3b8"/>
+              <rect x="324" y="21" width="44" height="12" rx="6" fill="#94a3b8"/>
+              <rect x="440" y="19" width="52" height="16" rx="8" fill="#0d6efd"/>
+              <rect x="14" y="54" width="240" height="86" rx="12" fill="#f1f5f9" stroke="#cbd5e1"/>
+              <rect x="266" y="54" width="240" height="86" rx="12" fill="#f1f5f9" stroke="#cbd5e1"/>
+              <rect x="280" y="88" width="200" height="12" rx="6" fill="#cbd5e1"/>
+              <rect x="280" y="88" width="130" height="12" rx="6" fill="#0d6efd"/>
+              <rect x="14" y="152" width="156" height="94" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+              <rect x="182" y="152" width="156" height="94" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+              <rect x="350" y="152" width="156" height="94" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+              <text x="26" y="76" font-size="11" fill="#334155" font-weight="bold">Member Card + Interests</text>
+              <text x="280" y="76" font-size="11" fill="#334155" font-weight="bold">Training Progress Bar</text>
+              <text x="26" y="176" font-size="11" fill="#334155">Recommended Guides</text>
+              <text x="194" y="176" font-size="11" fill="#334155">Upcoming Events</text>
+              <text x="362" y="176" font-size="11" fill="#334155">Forum &amp; Mentors</text>
+            </svg>
+          </div>
+          <div>
+            <strong style="font-size:9.5pt;color:#5b21b6;display:block;margin-bottom:4px;">2. Admin Dashboard (<code>admin.php</code>)</strong>
+            <svg viewBox="0 0 520 260" width="100%" style="background:#fff;border:1px solid #cbd5e1;border-radius:10px;">
+              <rect x="14" y="12" width="492" height="30" rx="15" fill="#ede9fe"/>
+              <circle cx="32" cy="27" r="9" fill="#5b21b6"/>
+              <rect x="14" y="50" width="90" height="18" rx="9" fill="#0d6efd"/>
+              <rect x="110" y="50" width="76" height="18" rx="9" fill="#e2e8f0"/>
+              <rect x="192" y="50" width="96" height="18" rx="9" fill="#e2e8f0"/>
+              <rect x="294" y="50" width="84" height="18" rx="9" fill="#e2e8f0"/>
+              <rect x="424" y="50" width="82" height="18" rx="9" fill="#0d6efd"/>
+              <rect x="14" y="78" width="116" height="52" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+              <rect x="140" y="78" width="116" height="52" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+              <rect x="266" y="78" width="116" height="52" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+              <rect x="392" y="78" width="114" height="52" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+              <text x="24" y="108" font-size="10.5" fill="#334155" font-weight="bold">Members KPI</text>
+              <text x="150" y="108" font-size="10.5" fill="#334155" font-weight="bold">Attendance %</text>
+              <text x="276" y="108" font-size="10.5" fill="#334155" font-weight="bold">Guides Done</text>
+              <text x="402" y="108" font-size="10.5" fill="#334155" font-weight="bold">Forum/Mentors</text>
+              <rect x="14" y="142" width="240" height="104" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+              <rect x="266" y="142" width="240" height="104" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+              <rect x="26" y="176" width="190" height="10" rx="5" fill="#0d6efd"/>
+              <rect x="26" y="198" width="140" height="10" rx="5" fill="#38bdf8"/>
+              <rect x="26" y="220" width="110" height="10" rx="5" fill="#93c5fd"/>
+              <text x="26" y="164" font-size="11" fill="#334155" font-weight="bold">Track Analytics Bars</text>
+              <text x="280" y="164" font-size="11" fill="#334155" font-weight="bold">Member Management &amp; CSV</text>
+              <line x1="280" y1="184" x2="490" y2="184" stroke="#cbd5e1" stroke-width="2"/>
+              <line x1="280" y1="206" x2="490" y2="206" stroke="#cbd5e1" stroke-width="2"/>
+              <line x1="280" y1="228" x2="490" y2="228" stroke="#cbd5e1" stroke-width="2"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: INTERFACE DESIGN -->
+  <section class="sheet">
+    <div class="sheet-head">
+      <div>
+        <div class="eyebrow">Section 4 &bull; Interface Design</div>
+        <h1>All 9 Application Screens</h1>
+      </div>
+      <div>Consistent Liquid Glass Shell</div>
+    </div>
+    <div class="cols-3">
+      <div class="screen-slot"><strong>1. Homepage (<code>index.php</code>)</strong>Hero "Learn. Build. Connect.", live community counters &amp; upcoming workshops.</div>
+      <div class="screen-slot"><strong>2. Registration (<code>signup.php</code>)</strong>Full name, email, hashed password, skill level &amp; learning interest checkboxes.</div>
+      <div class="screen-slot"><strong>3. Login (<code>login.php</code>)</strong>Session-regenerated authentication with password Show/Hide toggle.</div>
+      <div class="screen-slot"><strong>4. Dashboard (<code>dashboard.php</code>)</strong>Training progress bar, interest-matched resources, events &amp; forum pulse.</div>
+      <div class="screen-slot"><strong>5. Profile (<code>profile.php</code>)</strong>Member profile view/edit, bio, tracks, mentor toggle &amp; picture upload.</div>
+      <div class="screen-slot"><strong>6. Events (<code>events.php</code>)</strong>Upcoming workshops, RSVP registration, check-in &amp; participation table.</div>
+      <div class="screen-slot"><strong>7. Resources (<code>resources.php</code>)</strong>Filterable library of tutorials &amp; guides with completion tracking.</div>
+      <div class="screen-slot"><strong>8. Community (<code>community.php</code> &amp; <code>mentorship.php</code>)</strong>Discussion threads, helpful replies &amp; mentor-mentee pairing.</div>
+      <div class="screen-slot"><strong>9. Admin Panel (<code>admin.php</code>)</strong>User roles, event attendance, content CRUD, moderation &amp; CSV analytics.</div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: SYSTEM -->
+  <section class="sheet">
+    <div class="sheet-head">
+      <div>
+        <div class="eyebrow">Section 5 &bull; System Engineering</div>
+        <h1>System Architecture, Database ERD, Navigation &amp; Workflows</h1>
+      </div>
+      <div>PHP 8.2 + MySQL (PDO)</div>
+    </div>
+    <div class="cols-2">
+      <div class="card">
+        <h3>System Architecture &amp; Navigation Structure</h3>
+        <p><strong>3-Tier Architecture:</strong> Browser (HTML5/CSS3/JS) &harr; Apache/PHP 8 Presentation &amp; Auth Layer (<code>includes/auth.php</code>, <code>functions.php</code>, CSRF + Sessions) &harr; MySQL InnoDB (<code>config/database.php</code> PDO prepared statements).</p>
+        <p><strong>Navigation Tree:</strong> <code>index.php</code> &rarr; <code>signup.php</code> / <code>login.php</code> &rarr; Authenticated Shell: <code>dashboard.php</code> | <code>events.php</code> | <code>resources.php</code> | <code>community.php</code> &harr; <code>mentorship.php</code> | <code>members.php</code> &harr; <code>profile.php</code> | <code>admin.php</code> (Admin only) | <code>logout.php</code>.</p>
+        <h3>Main Workflows</h3>
+        <ol>
+          <li>Registration &rarr; Bcrypt Hash &rarr; Login &rarr; Personalized Dashboard.</li>
+          <li>Resource Study &rarr; Mark Complete &rarr; Progress % Recalculated.</li>
+          <li>Event RSVP &rarr; Check-in / Admin Verification &rarr; Analytics Report.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Entity Relationship Diagram (8 Tables)</h3>
+        <svg viewBox="0 0 540 270" width="100%" style="background:#fff;border:1px solid #cbd5e1;border-radius:10px;">
+          <rect x="200" y="95" width="130" height="72" rx="8" fill="#dbeafe" stroke="#0d6efd" stroke-width="2"/>
+          <text x="265" y="117" text-anchor="middle" font-size="12" font-weight="bold" fill="#0949b5">users (PK id)</text>
+          <text x="265" y="135" text-anchor="middle" font-size="9.5" fill="#1e293b">role, interests, avatar</text>
+          <text x="265" y="150" text-anchor="middle" font-size="9.5" fill="#1e293b">skill_level, status</text>
+
+          <rect x="14" y="14" width="140" height="54" rx="8" fill="#f8fafc" stroke="#64748b"/>
+          <text x="84" y="36" text-anchor="middle" font-size="11" font-weight="bold">events</text>
+          <text x="84" y="52" text-anchor="middle" font-size="9.5">date, capacity, track</text>
+
+          <rect x="14" y="104" width="145" height="54" rx="8" fill="#f0fdf4" stroke="#16a34a"/>
+          <text x="86" y="126" text-anchor="middle" font-size="10.5" font-weight="bold">event_registrations</text>
+          <text x="86" y="142" text-anchor="middle" font-size="9.5">FK event_id, user_id</text>
+
+          <rect x="14" y="198" width="140" height="54" rx="8" fill="#f8fafc" stroke="#64748b"/>
+          <text x="84" y="220" text-anchor="middle" font-size="11" font-weight="bold">resources</text>
+          <text x="84" y="236" text-anchor="middle" font-size="9.5">type, track, difficulty</text>
+
+          <rect x="200" y="198" width="140" height="54" rx="8" fill="#f0fdf4" stroke="#16a34a"/>
+          <text x="270" y="220" text-anchor="middle" font-size="10.5" font-weight="bold">resource_progress</text>
+          <text x="270" y="236" text-anchor="middle" font-size="9.5">FK resource_id, user_id</text>
+
+          <rect x="382" y="14" width="144" height="54" rx="8" fill="#f8fafc" stroke="#64748b"/>
+          <text x="454" y="36" text-anchor="middle" font-size="11" font-weight="bold">forum_topics</text>
+          <text x="454" y="52" text-anchor="middle" font-size="9.5">FK user_id, category</text>
+
+          <rect x="382" y="104" width="144" height="54" rx="8" fill="#f8fafc" stroke="#64748b"/>
+          <text x="454" y="126" text-anchor="middle" font-size="11" font-weight="bold">forum_replies</text>
+          <text x="454" y="142" text-anchor="middle" font-size="9.5">FK topic_id, user_id</text>
+
+          <rect x="382" y="198" width="144" height="54" rx="8" fill="#fef3c7" stroke="#d97706"/>
+          <text x="454" y="220" text-anchor="middle" font-size="10.5" font-weight="bold">mentorship_requests</text>
+          <text x="454" y="236" text-anchor="middle" font-size="9.5">FK mentee_id, mentor_id</text>
+
+          <line x1="84" y1="68" x2="84" y2="104" stroke="#64748b" stroke-width="1.5"/>
+          <line x1="159" y1="131" x2="200" y2="131" stroke="#0d6efd" stroke-width="1.5"/>
+          <line x1="154" y1="225" x2="200" y2="225" stroke="#64748b" stroke-width="1.5"/>
+          <line x1="265" y1="167" x2="265" y2="198" stroke="#0d6efd" stroke-width="1.5"/>
+          <line x1="330" y1="115" x2="382" y2="45" stroke="#0d6efd" stroke-width="1.5"/>
+          <line x1="330" y1="131" x2="382" y2="131" stroke="#0d6efd" stroke-width="1.5"/>
+          <line x1="454" y1="68" x2="454" y2="104" stroke="#64748b" stroke-width="1.5"/>
+          <line x1="330" y1="152" x2="382" y2="220" stroke="#d97706" stroke-width="1.5"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: FINAL PRODUCT -->
+  <section class="sheet">
+    <div class="sheet-head">
+      <div>
+        <div class="eyebrow">Section 6 &bull; Final Product &amp; Links</div>
+        <h1>Screenshots, Live System Link, GitHub &amp; QR Codes</h1>
+      </div>
+      <div>Submission Ready</div>
+    </div>
+    <div class="cols-2">
+      <div class="card">
+        <h3>Final Product Evidence</h3>
+        <div class="cols-2">
+          <div class="qr-card" style="padding:10px;">
+            <strong style="display:block;font-size:10pt;margin-bottom:6px;">Dashboard &amp; Training Progress</strong>
+            <img id="evImgDash" src="../assets/images/screen-dashboard.png" alt="Dashboard Screenshot" style="width:100%;height:auto;border-radius:8px;border:1px solid #cbd5e1;">
+            <input type="file" accept="image/*" class="no-print" style="margin-top:6px;width:100%;font-size:9pt;" onchange="swapEvidenceImg(this, 'evImgDash')">
+          </div>
+          <div class="qr-card" style="padding:10px;">
+            <strong style="display:block;font-size:10pt;margin-bottom:6px;">Admin Analytics &amp; Management</strong>
+            <img id="evImgAdmin" src="../assets/images/screen-admin.png" alt="Admin Panel Screenshot" style="width:100%;height:auto;border-radius:8px;border:1px solid #cbd5e1;">
+            <input type="file" accept="image/*" class="no-print" style="margin-top:6px;width:100%;font-size:9pt;" onchange="swapEvidenceImg(this, 'evImgAdmin')">
+          </div>
+        </div>
+        <p style="margin-top:14px;"><strong>Live System Link:</strong> <code id="sysLinkText">http://172.20.10.3/django_girls_platform/</code></p>
+        <p><strong>GitHub Repository:</strong> <code id="gitLinkText">https://github.com/djangogirlssl/django-girls-platform</code></p>
+      </div>
+      <div class="card" style="display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start;">
+        <div class="qr-card">
+          <strong style="display:block;margin-bottom:6px;">QR Code: Live System</strong>
+          <input id="pSysInput" class="qr-input no-print" type="url" value="http://172.20.10.3/django_girls_platform/">
+          <div id="pSysQr"></div>
+        </div>
+        <div class="qr-card">
+          <strong style="display:block;margin-bottom:6px;">QR Code: GitHub Repo</strong>
+          <input id="pGitInput" class="qr-input no-print" type="url" value="https://github.com/djangogirlssl/django-girls-platform">
+          <div id="pGitQr"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="../assets/js/qrcode-svg.js"></script>
+  <script>
+    (function () {
+      function attach(inputId, boxId, textId) {
+        var inp = document.getElementById(inputId);
+        var box = document.getElementById(boxId);
+        var txt = document.getElementById(textId);
+        function draw() {
+          var v = (inp.value || '').trim();
+          txt.textContent = v;
+          if (!v) return;
+          try { box.innerHTML = DG_QR.renderQrSvg(v, 185); } catch (e) { box.textContent = e.message; }
+        }
+        inp.addEventListener('input', draw);
+        draw();
+      }
+      attach('pSysInput', 'pSysQr', 'sysLinkText');
+      attach('pGitInput', 'pGitQr', 'gitLinkText');
+    })();
+
+    function swapEvidenceImg(input, imgId) {
+      var file = input.files && input.files[0];
+      if (!file) return;
+      var reader = new FileReader();
+      reader.onload = function (ev) {
+        document.getElementById(imgId).src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+  </script>
+</body>
+</html>
